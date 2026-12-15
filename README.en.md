@@ -25,6 +25,7 @@
 | Project | What it is | Stack | See it |
 |---|---|---|---|
 | **La Bolera Universo** | Management and scoring system for a bowling alley. Real client, in production. | Angular · Electron · Supabase | [Demo](https://bowlingdemo.nick-bern.com) |
+| **Sillón** | Multi-tenant SaaS booking app for barbershops and salons: online booking with no double-booking, Wompi payments, and AI that drafts reminders and answers with the salon's real catalog. | Spring Boot · PostgreSQL · Next.js · AI | [API](https://github.com/DevNico2905/tu-sillon) · [Web](https://github.com/DevNico2905/tu-sillon-web) |
 | **Mercado Páramo** | Direct sales between rural farmers and buyers. JWT-secured API deployed on AWS with CI/CD and a custom domain. | Spring Boot · PostgreSQL · AWS | [App](https://mercadoparamo.nick-bern.com) · [Swagger](https://api.mercadoparamo.nick-bern.com/swagger-ui/index.html) · [Repo](https://github.com/DevNico2905/mercado-paramo) |
 | **VetTurno** | Veterinary appointment management API. | Spring Boot · JPA | [Repo](https://github.com/DevNico2905/VetTurno) |
 

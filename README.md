@@ -25,6 +25,7 @@ Estudiante de **Ingeniería de Software** en la Universidad de La Salle y **desa
 | Proyecto | Qué es | Stack | Ver |
 |---|---|---|---|
 | **La Bolera Universo** | Gestión y puntuación para una bolera. Cliente real, en producción. | Angular · Electron · Supabase | [Demo](https://bowlingdemo.nick-bern.com) |
+| **Sillón** | Agenda SaaS multi-inquilino para barberías y salones: reservas en línea sin cruces de horario, pagos con Wompi e IA que redacta recordatorios y responde con el catálogo del salón. | Spring Boot · PostgreSQL · Next.js · IA | [API](https://github.com/DevNico2905/tu-sillon) · [Web](https://github.com/DevNico2905/tu-sillon-web) |
 | **Mercado Páramo** | Venta directa entre productores rurales y compradores. API con JWT desplegada en AWS con CI/CD y dominio propio. | Spring Boot · PostgreSQL · AWS | [App](https://mercadoparamo.nick-bern.com) · [Swagger](https://api.mercadoparamo.nick-bern.com/swagger-ui/index.html) · [Repo](https://github.com/DevNico2905/mercado-paramo) |
 | **VetTurno** | API de gestión de turnos veterinarios. | Spring Boot · JPA | [Repo](https://github.com/DevNico2905/VetTurno) |
 
